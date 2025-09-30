@@ -1,5 +1,8 @@
-## Hi there 👋
+## Hi, I'm stew 👋
 
+I'm really bad at coding and compiling things.
+
+I use an i5-4310m
 <!--
 **Stewarpt/Stewarpt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
